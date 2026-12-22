@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Sanjay Santhanam" />
 
-<img src="assets/typing.svg" alt="Building backend systems, native apps and dev tools. 400+ PRs merged into open-source repos. Shipping Slab, an offline PDF studio in Rust." />
+<img src="assets/typing.svg" alt="Building backend systems, native apps and dev tools. 460+ PRs merged into open-source repos. Shipping Slab, an offline PDF studio in Rust." />
 
 <br /><br />
 
@@ -19,6 +19,8 @@
 Hey, I'm Sanjay, a software engineer working on backend systems, native apps and developer tools. Most of what I build is local-first: durable Python workflows on SQLite, a Rust PDF studio, macOS utilities in Swift, and a long tail of browser tools. I also spend a lot of time sending fixes upstream to language tooling, developer infrastructure and AI agent projects.
 
 The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sanjay24/).
+
+**Currently:** shipping Slab, contributing upstream to Python and AI agent tooling, and building local-first developer tools that keep working offline.
 
 ## Slab
 
@@ -89,7 +91,7 @@ Also: [ferry](https://github.com/Sanjays2402/ferry) (task queue with crash recov
 
 ## Open source
 
-I've had more than 410 pull requests merged across 280+ open-source repositories, mostly Python tooling, developer infrastructure and AI agent frameworks. These are the projects I work in the most:
+I've had more than 460 pull requests merged across 280+ open-source repositories, mostly Python tooling, developer infrastructure and AI agent frameworks. These are the projects I work in the most:
 
 <div align="center">
 
@@ -103,6 +105,8 @@ I've had more than 410 pull requests merged across 280+ open-source repositories
 </div>
 
 I've also had PRs merged in [OpenHands](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [uv](https://github.com/astral-sh/uv/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Ruff](https://github.com/astral-sh/ruff/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [OpenBB](https://github.com/openbq-org/OpenBB/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Helix](https://github.com/helix-editor/helix/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [LightRAG](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [DeepTutor](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [1Panel](https://github.com/1Panel-dev/1Panel/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [CyberChef](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Glances](https://github.com/nicolargo/glances/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [tqdm](https://github.com/tqdm/tqdm/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Dash](https://github.com/plotly/dash/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Tornado](https://github.com/tornadoweb/tornado/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Apprise](https://github.com/caronc/apprise/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [ranger](https://github.com/ranger/ranger/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [GoReleaser](https://github.com/goreleaser/goreleaser/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [beets](https://github.com/beetbox/beets/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) and [Prowler](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged).
+
+Recent merges include [RDFLib](https://github.com/RDFLib/rdflib/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [treelib](https://github.com/caesar0301/treelib/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Tornado](https://github.com/tornadoweb/tornado/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged).
 
 The full list, the counting method and maintainer acknowledgments for incorporated work are in the [contribution audit](CONTRIBUTIONS.md).
 
