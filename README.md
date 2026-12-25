@@ -20,8 +20,6 @@ Hey, I'm Sanjay, a software engineer working on backend systems, native apps and
 
 The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sanjay24/).
 
-**Currently:** shipping Slab, contributing upstream to Python and AI agent tooling, and building local-first developer tools that keep working offline.
-
 ## Slab
 
 <div align="center">
@@ -38,7 +36,6 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sanjay24/
 
 <a href="https://github.com/Sanjays2402/slab/releases/latest"><img src="https://img.shields.io/github/v/release/Sanjays2402/slab?style=for-the-badge&color=f0b429&labelColor=0d1117&label=release" alt="Latest release" /></a>
 <a href="https://github.com/Sanjays2402/slab/releases"><img src="https://img.shields.io/github/downloads/Sanjays2402/slab/total?style=for-the-badge&color=f0b429&labelColor=0d1117&label=downloads" alt="Downloads" /></a>
-<a href="https://github.com/Sanjays2402/slab/stargazers"><img src="https://img.shields.io/github/stars/Sanjays2402/slab?style=for-the-badge&color=f0b429&labelColor=0d1117&label=stars" alt="GitHub stars" /></a>
 <img src="https://img.shields.io/badge/Rust-0d1117?style=for-the-badge&logo=rust&logoColor=f0b429" alt="Rust" />
 
 </div>
@@ -91,7 +88,7 @@ Also: [ferry](https://github.com/Sanjays2402/ferry) (task queue with crash recov
 
 ## Open source
 
-I've had more than 460 pull requests merged across 280+ open-source repositories, mostly Python tooling, developer infrastructure and AI agent frameworks. These are the projects I work in the most:
+I've had more than 460 pull requests merged across 310+ open-source repositories, mostly Python tooling, developer infrastructure and AI agent frameworks. These are the projects I work in the most:
 
 <div align="center">
 
@@ -104,11 +101,15 @@ I've had more than 460 pull requests merged across 280+ open-source repositories
 
 </div>
 
-I've also had PRs merged in [OpenHands](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [uv](https://github.com/astral-sh/uv/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Ruff](https://github.com/astral-sh/ruff/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [OpenBB](https://github.com/openbq-org/OpenBB/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Helix](https://github.com/helix-editor/helix/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [LightRAG](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [DeepTutor](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [1Panel](https://github.com/1Panel-dev/1Panel/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [CyberChef](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Glances](https://github.com/nicolargo/glances/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [tqdm](https://github.com/tqdm/tqdm/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Dash](https://github.com/plotly/dash/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Tornado](https://github.com/tornadoweb/tornado/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Apprise](https://github.com/caronc/apprise/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [ranger](https://github.com/ranger/ranger/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [GoReleaser](https://github.com/goreleaser/goreleaser/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [beets](https://github.com/beetbox/beets/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) and [Prowler](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged).
+I've also had PRs merged in:
 
-Recent merges include [RDFLib](https://github.com/RDFLib/rdflib/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [treelib](https://github.com/caesar0301/treelib/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Tornado](https://github.com/tornadoweb/tornado/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged).
+- **AI agents and LLM tooling:** [OpenHands](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [LightRAG](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [DeepTutor](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged)
+- **Python tools and libraries:** [uv](https://github.com/astral-sh/uv/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [Ruff](https://github.com/astral-sh/ruff/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [Tornado](https://github.com/tornadoweb/tornado/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [Dash](https://github.com/plotly/dash/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [tqdm](https://github.com/tqdm/tqdm/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [Apprise](https://github.com/caronc/apprise/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [beets](https://github.com/beetbox/beets/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [OpenBB](https://github.com/openbq-org/OpenBB/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [Glances](https://github.com/nicolargo/glances/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [ranger](https://github.com/ranger/ranger/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged)
+- **Developer tools and infrastructure:** [Helix](https://github.com/helix-editor/helix/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [1Panel](https://github.com/1Panel-dev/1Panel/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [CyberChef](https://github.com/gchq/CyberChef/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [Mantine](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [GoReleaser](https://github.com/goreleaser/goreleaser/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) · [Prowler](https://github.com/prowler-cloud/prowler/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged)
 
-The full list, the counting method and maintainer acknowledgments for incorporated work are in the [contribution audit](CONTRIBUTIONS.md).
+Recent merges include [Jest](https://github.com/jestjs/jest/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [ouch](https://github.com/ouch-org/ouch/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [RDFLib](https://github.com/RDFLib/rdflib/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [RustSec](https://github.com/rustsec/rustsec/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged), [Strawberry](https://github.com/strawberry-graphql/strawberry/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged) and [torchao](https://github.com/pytorch/ao/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged).
+
+The counting method and maintainer acknowledgments for incorporated work are in the [contribution audit](CONTRIBUTIONS.md), a snapshot from October 2026.
 
 ## Stack
 
