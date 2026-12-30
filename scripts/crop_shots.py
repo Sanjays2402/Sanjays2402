@@ -18,8 +18,8 @@ RAW = "https://raw.githubusercontent.com/Sanjays2402/"
 SHOTS = {
     "gitsight": "gitsight/main/screenshots/commit-graph-hero.png",
     "retrace": "retrace/main/docs/assets/feature-recovered.png",
-    "optune-dark": "optune/main/docs/screenshots/buttons-dark.png",
-    "optune-light": "optune/main/docs/screenshots/buttons-light.png",
+    "optune-buttons-dark": "optune/main/docs/screenshots/buttons-dark.png",
+    "optune-buttons-light": "optune/main/docs/screenshots/buttons-light.png",
 }
 
 
