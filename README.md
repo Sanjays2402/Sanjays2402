@@ -49,7 +49,7 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sanjay24/
 <sub><code>Python</code> · <code>SQLite</code> · <code>Redis</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Sanjays2402/raft"><img src="profile/shots/raft-servers.jpg" alt="Three Raft servers in a terminal, electing a leader and applying the same entries" /></a>
+<a href="https://github.com/Sanjays2402/raft"><img src="profile/shots/raft.jpg" alt="Timeline of a simulated Raft cluster electing a new leader after the old one is cut off" /></a>
 <b><a href="https://github.com/Sanjays2402/raft">raft</a></b>: the Raft consensus algorithm in pure Python. Leader election, log replication, PreVote and leadership transfer.<br />
 <sub><code>Python</code> · <code>Distributed systems</code></sub>
 </td>
@@ -61,7 +61,7 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sanjay24/
 <sub><code>Python</code> · <code>asyncio</code> · <a href="https://sanjays2402.github.io/retrace/">Playground →</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Sanjays2402/snip"><img src="profile/shots/snip-api.jpg" alt="Snip API documentation showing the link endpoints" /></a>
+<a href="https://github.com/Sanjays2402/snip"><img src="profile/shots/snip.jpg" alt="Snip architecture: Express API, Redis, PostgreSQL, background workers and ClickHouse" /></a>
 <b><a href="https://github.com/Sanjays2402/snip">Snip</a></b>: a link platform API with cached redirects, click analytics, signed webhooks and team workspaces.<br />
 <sub><code>TypeScript</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>ClickHouse</code></sub>
 </td>
