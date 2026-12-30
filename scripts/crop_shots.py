@@ -17,12 +17,9 @@ RAW = "https://raw.githubusercontent.com/Sanjays2402/"
 
 SHOTS = {
     "gitsight": "gitsight/main/screenshots/commit-graph-hero.png",
-    "tilt": "Tilt/main/assets/readme-hero.png",
-    "context-clipboard": ("context-clipboard/main/docs/hero.png", (13, 17, 23)),
     "retrace": "retrace/main/docs/assets/feature-recovered.png",
-    "optune-dark": "optune/main/docs/screenshots/hero-dark.png",
-    "optune-light": "optune/main/docs/screenshots/hero-light.png",
-    "city-friction-map": "city-friction-map/main/docs/screenshots/desktop.png",
+    "optune-dark": "optune/main/docs/screenshots/buttons-dark.png",
+    "optune-light": "optune/main/docs/screenshots/buttons-light.png",
 }
 
 

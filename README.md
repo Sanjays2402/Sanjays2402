@@ -75,7 +75,7 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sanjay24/
 <td width="50%" valign="top">
 <a href="https://github.com/Sanjays2402/optune"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjays2402/Sanjays2402/main/profile/shots/optune-dark.jpg" />
-  <img src="https://raw.githubusercontent.com/Sanjays2402/Sanjays2402/main/profile/shots/optune-light.jpg" alt="Optune on macOS" />
+  <img src="https://raw.githubusercontent.com/Sanjays2402/Sanjays2402/main/profile/shots/optune-light.jpg" alt="Optune on macOS: choosing what each mouse button does" />
 </picture></a>
 <b><a href="https://github.com/Sanjays2402/optune">Optune</a></b>: native macOS controls for Logitech MX devices. Battery, DPI, button remapping and per-app profiles.<br />
 <sub><code>Swift 6</code> · <code>SwiftUI</code> · <code>HID++</code> · <a href="https://github.com/Sanjays2402/homebrew-optune">Homebrew tap →</a></sub>
