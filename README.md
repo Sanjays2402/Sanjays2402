@@ -7,7 +7,6 @@
 <br /><br />
 
 <a href="https://www.linkedin.com/in/sanjay24/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=f0b429" alt="LinkedIn" /></a>
-<a href="https://sanjays2402.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=f0b429" alt="Portfolio" /></a>
 <a href="CONTRIBUTIONS.md"><img src="https://img.shields.io/badge/Contribution_audit-0d1117?style=for-the-badge&logo=github&logoColor=f0b429" alt="Contribution audit" /></a>
 <br />
 <a href="https://github.com/pulls?q=is%3Apr+author%3ASanjays2402+is%3Amerged+-user%3ASanjays2402"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3ASanjays2402%20is%3Amerged%20-user%3ASanjays2402&label=merged%20upstream&style=for-the-badge&color=f0b429&labelColor=0d1117" alt="PRs merged upstream" /></a>
