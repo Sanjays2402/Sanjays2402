@@ -44,29 +44,34 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sanjay24/
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Sanjays2402/gitsight"><img src="profile/shots/gitsight.jpg" alt="GitSight commit graph" /></a>
-<b><a href="https://github.com/Sanjays2402/gitsight">GitSight</a></b>: Git history inside VS Code. Commit graph, blame heatmap, interactive rebase, worktrees and PRs.<br />
-<sub><code>TypeScript</code> · <code>VS Code</code></sub>
+<a href="https://github.com/Sanjays2402/ferry"><img src="profile/shots/ferry.jpg" alt="Ferry dashboard with queues, throughput and workers" /></a>
+<b><a href="https://github.com/Sanjays2402/ferry">ferry</a></b>: a distributed task queue that starts on one SQLite file and scales to Redis. Atomic claims, retries, cron and crash recovery.<br />
+<sub><code>Python</code> · <code>SQLite</code> · <code>Redis</code></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Sanjays2402/Tilt"><img src="profile/shots/tilt.jpg" alt="Tilt on a MacBook" /></a>
-<b><a href="https://github.com/Sanjays2402/Tilt">Tilt</a></b>: turns MacBook lid movement into live perspective, blur and dimming effects, rendered on the GPU.<br />
-<sub><code>Swift</code> · <code>Metal</code> · <code>ScreenCaptureKit</code></sub>
+<a href="https://github.com/Sanjays2402/raft"><img src="profile/shots/raft.jpg" alt="Timeline of a simulated Raft cluster electing a new leader after the old one is cut off" /></a>
+<b><a href="https://github.com/Sanjays2402/raft">raft</a></b>: the Raft consensus algorithm in pure Python. Leader election, log replication, PreVote and leadership transfer.<br />
+<sub><code>Python</code> · <code>Distributed systems</code></sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Sanjays2402/context-clipboard"><img src="profile/shots/context-clipboard.jpg" alt="Context Clipboard" /></a>
-<b><a href="https://github.com/Sanjays2402/context-clipboard">Context Clipboard</a></b>: a clipboard that remembers where you copied from: source URL, page title and surrounding paragraph.<br />
-<sub><code>TypeScript</code> · <code>Browser extension</code> · <a href="https://sanjays2402.github.io/context-clipboard/">Explore →</a></sub>
-</td>
 <td width="50%" valign="top">
 <a href="https://github.com/Sanjays2402/retrace"><img src="profile/shots/retrace.jpg" alt="Retrace recovering a workflow" /></a>
 <b><a href="https://github.com/Sanjays2402/retrace">retrace</a></b>: crash-resumable Python workflows. Durable SQLite checkpoints, retries and a live inspector.<br />
 <sub><code>Python</code> · <code>asyncio</code> · <a href="https://sanjays2402.github.io/retrace/">Playground →</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/Sanjays2402/snip"><img src="profile/shots/snip.jpg" alt="Snip architecture: Express API, Redis, PostgreSQL, background workers and ClickHouse" /></a>
+<b><a href="https://github.com/Sanjays2402/snip">Snip</a></b>: a link platform API with cached redirects, click analytics, signed webhooks and team workspaces.<br />
+<sub><code>TypeScript</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>ClickHouse</code></sub>
+</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Sanjays2402/gitsight"><img src="profile/shots/gitsight.jpg" alt="GitSight commit graph" /></a>
+<b><a href="https://github.com/Sanjays2402/gitsight">GitSight</a></b>: Git history inside VS Code. Commit graph, blame heatmap, interactive rebase, worktrees and PRs.<br />
+<sub><code>TypeScript</code> · <code>VS Code</code></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://github.com/Sanjays2402/optune"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sanjays2402/Sanjays2402/main/profile/shots/optune-dark.jpg" />
@@ -75,15 +80,10 @@ The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/sanjay24/
 <b><a href="https://github.com/Sanjays2402/optune">Optune</a></b>: native macOS controls for Logitech MX devices. Battery, DPI, button remapping and per-app profiles.<br />
 <sub><code>Swift 6</code> · <code>SwiftUI</code> · <code>HID++</code> · <a href="https://github.com/Sanjays2402/homebrew-optune">Homebrew tap →</a></sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/Sanjays2402/city-friction-map"><img src="profile/shots/city-friction-map.jpg" alt="city-friction-map" /></a>
-<b><a href="https://github.com/Sanjays2402/city-friction-map">city-friction-map</a></b>: a community map of everyday city obstacles. Report, verify and share heads-ups, with GeoJSON export.<br />
-<sub><code>JavaScript</code> · <code>Express</code> · <code>SQLite</code> · <code>Leaflet</code></sub>
-</td>
 </tr>
 </table>
 
-Also: [ferry](https://github.com/Sanjays2402/ferry) (task queue with crash recovery) · [tsk](https://github.com/Sanjays2402/tsk) (Markdown-backed terminal todos in Go) · [Snip](https://github.com/Sanjays2402/snip) (link analytics API) · [copilot-usage-tracker](https://github.com/Sanjays2402/copilot-usage-tracker) (Copilot spend and attribution) · [raft](https://github.com/Sanjays2402/raft) (Raft consensus core in pure Python)
+Also: [secure-notes-app](https://github.com/Sanjays2402/secure-notes-app) (serverless notes, each encrypted with its own KMS key) · [realtime-log-monitor](https://github.com/Sanjays2402/realtime-log-monitor) (event-driven log alerts on AWS) · [copilot-usage-tracker](https://github.com/Sanjays2402/copilot-usage-tracker) (Copilot spend and attribution) · [tsk](https://github.com/Sanjays2402/tsk) (Markdown-backed terminal todos in Go)
 
 ## Open source
 
